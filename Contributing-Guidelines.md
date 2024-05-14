@@ -75,6 +75,10 @@ def test_general_utils_dummy_function(input_status: str,
 ### general_utils
 * **general_utils_dummy_function** - It is used to test the import of the whole package and to construct the first issue of the repository.
 ```
+* Update the `CHANGELOG.md` as following:
+```markdown
+- [x] Add function `function_name` in `/path/to/python/file`
+```
 
 # 3. Create the Pull Request
 * Go under the `Pull Requests` tab in the GitHub Repository page
