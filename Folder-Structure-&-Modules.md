@@ -24,3 +24,19 @@
 ### logging_module.py
 - `get_logger` - Retrieve a Logger object for logging purposes
 - `log_configuration.yaml` - Configurations for the function `src/logging_module/logging_module.get_logger`
+
+# tests
+## conftest.py
+- `fixture_data_config` - Fixture for a Dictionary test data config with structure
+- `fixture_exception_data_config` - Fixture for a Dictionary test exception data config with structure
+
+## test_general_utils.py
+- `test_read_configuration` - Test the function src.general_utils.general_utils.read_configuration by reading test configuration entries
+- `test_read_configuration_exceptions` - Test the exceptions to the function src.general_utils.general_utils.read_configuration
+- `test_build_path_from_list` - Test the function src.general_utils.general_utils.build_path_from_list by comparing built absolute path with the expected one
+- `test_read_data_from_config` - Test the function src.general_utils.general_utils.read_data_from_config by reading test data entries from config file
+- `test_read_data_from_config_exceptions` - Test the exceptions to the function src.general_utils.general_utils.read_data_from_config
+
+## test_logging_module.py
+- `test_get_logger` - Test the function src.logging_module.logging_module.get_logger
+- `test_get_logger_exceptions` - Test the exceptions trigger by the function src.logging_module.logging_module.get_logger
