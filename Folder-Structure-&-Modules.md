@@ -37,6 +37,6 @@
 - `test_read_data_from_config` - Test the function src.general_utils.general_utils.read_data_from_config by reading test data entries from config file
 - `test_read_data_from_config_exceptions` - Test the exceptions to the function src.general_utils.general_utils.read_data_from_config
 
-## test_logging_module.py
+## test_logging_module.py
 - `test_get_logger` - Test the function src.logging_module.logging_module.get_logger
 - `test_get_logger_exceptions` - Test the exceptions trigger by the function src.logging_module.logging_module.get_logger
