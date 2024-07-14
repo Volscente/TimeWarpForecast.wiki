@@ -27,10 +27,16 @@
 - `get_logger` - Retrieve a Logger object for logging purposes
 - `log_configuration.yaml` - Configurations for the function `src/logging_module/logging_module.get_logger`
 
+## model_training
+### model_training.py
+- `BoostedHybridModel` - The class implements a Boosted Hybrid Model for Time Series Forecasting
+
 # tests
 ## conftest.py
 - `fixture_data_config` - Fixture for a Dictionary test data config with structure
 - `fixture_exception_data_config` - Fixture for a Dictionary test exception data config with structure
+- `fixture_test_boosted_hybrid_model_data` - Fixture for Pandas DataFrame test data for a Boosted Hybrid Model
+- `fixture_test_boosted_hybrid_model` - Fixture for an object of class src.model_training.model_training.BoostedHybridModel
 
 ## test_general_utils.py
 - `test_read_configuration` - Test the function src.general_utils.general_utils.read_configuration by reading test configuration entries
