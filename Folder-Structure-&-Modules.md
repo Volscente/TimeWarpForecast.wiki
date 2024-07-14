@@ -5,6 +5,8 @@
 # data
 ## raw
 - `tunnel.csv` - Dataset of number of vehicles transiting per date
+- `flu_trends.csv` - Dataset containing data about Flu Visits
+- `us_retail_sales.csv` - Dataset containing data about Retail Sales in the US
 
 ## test
 - `test_data.csv` - Dataset for PyTest tests
