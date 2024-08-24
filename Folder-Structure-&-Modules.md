@@ -12,6 +12,7 @@
 - `energy_productions.csv` - Data of energy production
 - `airline_passengers.csv` - Data of passengers of an airline company per month
 - `macrodata.csv` - Data of economics indicators
+- `samples.csv` - Data for Granger Causality Test
 
 ## test
 - `test_data.csv` - Dataset for PyTest tests
