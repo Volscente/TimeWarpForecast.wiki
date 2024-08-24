@@ -4,14 +4,27 @@
 
 # data
 ## raw
-- `tunnel.csv` - Dataset of number of vehicles transiting per date
-- `flu_trends.csv` - Dataset containing data about Flu Visits
-- `us_retail_sales.csv` - Dataset containing data about Retail Sales in the US
+- `tunnel.csv` - Data of number of vehicles transiting per date
+- `flu_trends.csv` - Data of data about Flu Visits
+- `us_retail_sales.csv` - Data of data about Retail Sales in the US
+- `us_population.csv` - Data of info about US growing population
+- `daily_female_births.csv` - Data of female births per day
+- `energy_productions.csv` - Data of energy production
+- `airline_passengers.csv` - Data of passengers of an airline company per month
+- `macrodata.csv` - Data of economics indicators
 
 ## test
 - `test_data.csv` - Dataset for PyTest tests
 
 # Notebooks
+
+## code_utils
+- `pandas_code_utils.ipynb` - Pandas code snippets for Time Series
+- `statsmodels_code_utils.ipynb` - Statsmodels code snippets for Time Series Analysis and Modeling
+
+## hybrid_models
+- `us_retail_sales.ipynb` - Model the Time Series in `data/raw/us_retail_sales.csv` using Hybrid Models
+
 ## linear_regression
 - `kaggle_tunnel_data.ipynb` - Develop a Linear Regression model for Time Series Forecast over the tunnel dataset
 
