@@ -13,6 +13,11 @@
 - `airline_passengers.csv` - Data of passengers of an airline company per month
 - `macrodata.csv` - Data of economics indicators
 - `samples.csv` - Data for Granger Causality Test
+- `trade_inventories.csv` - Data of inventory number of products
+- `co2__mm_mlo.csv` - Data of CO2 emission
+- `restaurant_visitors.csv` - Data of restaurant visitors
+- `money_stock.csv` - Data of money stock purchases
+- `personal_spending.csv` - Data of people personal spending money
 
 ## test
 - `test_data.csv` - Dataset for PyTest tests
